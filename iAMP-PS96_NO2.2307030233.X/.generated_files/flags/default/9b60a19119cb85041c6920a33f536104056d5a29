@@ -1,0 +1,1 @@
+ -c -mcpu=$(MP_PROCESSOR_OPTION)      -g -D__DEBUG   -mno-eds-warn  -omf=elf -DXPRJ_default=$(CND_CONF)  -legacy-libc  $(COMPARISON_BUILD)  -fno-short-double -mlarge-code -mlarge-data -mlarge-scalar -O0 -msmart-io=1 -Wall -msfr-warn=off   C:\Users\atila\OneDrive\Desktop\RA Exteded  Embedded Code (Ambient Temp+FAN) 0908\iAMP-PS96_NO2.2307030233.X\file\ABIS_User.c
